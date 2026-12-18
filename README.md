@@ -1,21 +1,27 @@
-```
-print("Welcome to my github!😆")
-```
+## Hi, I'm Isaque 👋
+
+👨‍💻 Full-stack developer building web applications with **TypeScript, React/Next.js, Java/Spring Boot and PostgreSQL**.
+
+🎓 Information Systems student at the Federal University of Uberlândia (UFU).
+
+🚀 I've shipped production apps with authentication, payments and relational databases, and I've worked in teams using **Scrum**.
 
 ---
 
-👨‍💻 Backend Python Developer
+### 🛠️ Tech stack
 
-🎓 Undergraduate in Information Systems from the Federal University of Uberlândia
+**Front-end:** TypeScript · React · Next.js · Tailwind CSS · shadcn/ui
 
----
+**Back-end:** Java · Spring Boot · Python
 
-### 🌍 Connect with me!
+**Data & infra:** PostgreSQL · Supabase · Vercel · Git
 
-✉️ Send me an email: <isaqueaj11@gmail.com>
-
-🔗 Let's connect: [LinkedIn](https://www.linkedin.com/in/isaquearauj)
+[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,java,spring,python,postgres,supabase,vercel,git)](https://skillicons.dev)
 
 ---
 
-[![My Skills](https://skillicons.dev/icons?i=python,fastapi,flask,django,postman,mysql,postgres,git)](https://skillicons.dev)
+### 🌍 Connect with me
+
+✉️ Email: <isaqueaj11@gmail.com>
+
+🔗 [LinkedIn](https://www.linkedin.com/in/isaquearauj)
