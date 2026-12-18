@@ -1,6 +1,6 @@
 ## Hi, I'm Isaque 👋
 
-👨‍💻 Full-stack developer building web applications with **TypeScript, React/Next.js, Java/Spring Boot and PostgreSQL**.
+👨‍💻 Full-stack developer building web applications with **TypeScript, React/Next.js, Node.js/NestJS and PostgreSQL**.
 
 🎓 Information Systems student at the Federal University of Uberlândia (UFU).
 
@@ -12,11 +12,11 @@
 
 **Front-end:** TypeScript · React · Next.js · Tailwind CSS · shadcn/ui
 
-**Back-end:** Java · Spring Boot · Python
+**Back-end:** Node.js · NestJS · Python · Java
 
 **Data & infra:** PostgreSQL · Supabase · Vercel · Git
 
-[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,java,spring,python,postgres,supabase,vercel,git)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,nestjs,python,java,postgres,supabase,vercel,git)](https://skillicons.dev)
 
 ---
 
