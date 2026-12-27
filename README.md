@@ -25,9 +25,9 @@ I started my career in infrastructure, and that background makes me think about 
 
 **Back-end:** Node.js · NestJS · Python · Rust · Java · Spring Boot
 
-**Data:** PostgreSQL · Supabase · Firebase
+**Data:** SQL · Firestore · Supabase
 
-**Infra & automation:** Docker · Linux · Nginx · AWS · GCP · Oracle Cloud · n8n
+**Infra & automation:** Docker · Linux · AWS · GCP · Oracle Cloud · n8n
 
 ---
 
