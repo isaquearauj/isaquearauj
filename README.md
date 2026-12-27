@@ -23,9 +23,9 @@ I started my career in infrastructure, and that background makes me think about 
 
 **Front-end:** TypeScript · JavaScript · React · Next.js · Tailwind CSS
 
-**Back-end:** Node.js · NestJS · Python · Rust · Java · Spring Boot
+**Back-end:** Node.js · NestJS · Python · Rust
 
-**Data:** SQL · Firestore · Supabase
+**Data:** SQL · Firestore
 
 **Infra & automation:** Docker · Linux · AWS · GCP · Oracle Cloud · n8n
 
